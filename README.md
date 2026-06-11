@@ -15,4 +15,4 @@ An interactive Power BI dashboard designed to analyze 1,400+ Amazon product reco
 * **Power BI Desktop:** Data visualization, UI/UX grid layout design, dashboard formatting.
 * **Data Analytics Principles:** Data aggregation (Averages vs. Sums), KPI creation, reporting usability.
 * **Dataset Source:** Amazon Sales Dataset (Kaggle).
-*
+
